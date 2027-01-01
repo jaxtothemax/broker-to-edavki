@@ -1,20 +1,20 @@
 {
-  "retrievedAt": "2026-10-07T21:11:00.000Z",
-  "completeThrough": "2026-10-07",
+  "retrievedAt": "2027-01-01T22:21:04.081Z",
+  "completeThrough": "2026-12-31",
   "daily": {
     "url": "https://www.bsi.si/_data/tecajnice/dtecbs-l.xml",
-    "lastModified": "Wed, 07 Oct 2026 13:58:47 GMT",
-    "sha256": "3b218cdcc616bcd3a57a62ee5e4ba8f7596acf71ed93c3d7893a4bbcbb2d40e3",
-    "lists": 5061,
+    "lastModified": "Thu, 31 Dec 2026 14:58:48 GMT",
+    "sha256": "70236963d795cb3fec1e035c2c4ea3fdecb271dfe186eeae7bea5ad5fdd98e70",
+    "lists": 5121,
     "first": "2007-01-01",
-    "last": "2026-10-07"
+    "last": "2026-12-31"
   },
   "monthly": {
     "url": "https://www.bsi.si/_data/tecajnice/EksotTecBS-l.xml",
-    "lastModified": "Wed, 30 Sep 2026 12:34:22 GMT",
-    "sha256": "a0cd2ad5ef7e3c2121bc272e9408c69b12bda7875437116145c9c27e5f54e924",
-    "lists": 248,
+    "lastModified": "Thu, 31 Dec 2026 13:21:25 GMT",
+    "sha256": "9cc93057982d2d35b905f03c6bcaa4a0fb282228226b0f161822a03a9c614a88",
+    "lists": 251,
     "first": "2007-01-01",
-    "last": "2026-10-01"
+    "last": "2027-01-01"
   }
 }
